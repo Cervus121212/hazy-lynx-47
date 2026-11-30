@@ -1,10 +1,10 @@
 # EMBERVALE — Survive the Long Night
 
 [![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Cervus121212/REPO-NAME/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Cervus121212/REPO-NAME/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Cervus121212/hazy-lynx-47/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Cervus121212/hazy-lynx-47/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
-<!-- NOTE TO COORDINATOR: replace REPO-NAME (2 places) with the random public repo name when the repo is created. -->
+<!-- NOTE TO COORDINATOR: replace hazy-lynx-47 (2 places) with the random public repo name when the repo is created. -->
 
 You are Wren, the last warden of Embervale. Gather by day, build by dusk,
 survive the night — hold out until the dawn of day 6 and the vale is yours.
